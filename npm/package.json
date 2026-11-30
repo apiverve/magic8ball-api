@@ -1,7 +1,7 @@
 {
   "name": "@apiverve/magic8ball",
-  "version": "1.2.6",
-  "description": "Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal.",
+  "version": "1.2.7",
+  "description": "Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal. For entertainment purposes only.",
   "main": "index.js",
   "types": "index.d.ts",
   "sideEffects": false,
@@ -23,7 +23,7 @@
     "directory": "npm"
   },
   "keywords": [
-    "magic 8 ball", "fortune teller", "random answer", "prediction", "decision maker"
+    "magic 8 ball", "random answer", "decision maker", "magic eight ball", "yes no generator"
   ],
   "author": {
     "name": "APIVerve",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }

@@ -1,6 +1,6 @@
 # Magic 8-Ball API
 
-Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal.
+Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal. For entertainment purposes only.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/magic8ball.svg)](https://www.npmjs.com/package/@apiverve/magic8ball)
 
