@@ -1,6 +1,6 @@
 # Magic 8-Ball API - Dart/Flutter Client
 
-Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal.
+Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal. For entertainment purposes only.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_magic8ball.svg)](https://pub.dev/packages/apiverve_magic8ball)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_magic8ball: ^1.2.6
+  apiverve_magic8ball: ^1.2.7
 ```
 
 Then run:
