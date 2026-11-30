@@ -1,7 +1,7 @@
 {
     "name": "apiverve/magic8ball",
-    "description": "Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal.",
-    "version": "1.2.6",
+    "description": "Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal. For entertainment purposes only.",
+    "version": "1.2.7",
     "type": "library",
     "license": "MIT",
     "authors": [
@@ -16,10 +16,10 @@
         "apiverve",
         "magic8ball",
         "magic 8 ball",
-        "fortune teller",
         "random answer",
-        "prediction",
-        "decision maker"
+        "decision maker",
+        "magic eight ball",
+        "yes no generator"
     ],
     "homepage": "https://apiverve.com/marketplace/magic8ball?utm_source=php&utm_medium=referral&utm_content=homepage",
     "support": {
