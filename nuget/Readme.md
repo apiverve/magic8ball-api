@@ -1,7 +1,7 @@
 Magic 8-Ball API
 ============
 
-Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal.
+Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal. For entertainment purposes only.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.Magic8Ball.svg)](https://www.nuget.org/packages/APIVerve.API.Magic8Ball)
