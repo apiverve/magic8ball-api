@@ -1,6 +1,6 @@
 # [Magic 8-Ball API](https://apiverve.com/marketplace/magic8ball?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal.
+Magic 8-Ball is a fun tool that provides random predictions and answers like the classic toy. It returns one of 20 classic Magic 8-Ball responses categorized as affirmative, negative, or non-committal. For entertainment purposes only.
 
 The Magic 8-Ball API provides a simple, reliable way to integrate magic 8-ball functionality into your applications. Built for developers who need production-ready magic 8-ball capabilities without the complexity of building from scratch.
 
